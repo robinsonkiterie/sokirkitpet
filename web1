@@ -1,0 +1,387 @@
+<!-- =========================
+     EDUCATION SECTION
+========================== -->
+<section id="education" class="py-5 bg-light">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h6 class="text-primary fw-bold">MY JOURNEY</h6>
+            <h2 class="fw-bold display-5">Education & Professional Training</h2>
+            <p class="text-muted">
+                My academic journey reflects a strong foundation in Information Technology,
+                Business Administration, Accounting, Education and Project Management.
+            </p>
+        </div>
+
+        <div class="timeline">
+
+            <!-- JKUAT -->
+            <div class="timeline-item" data-aos="fade-right">
+                <div class="timeline-icon">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+
+                <div class="timeline-content">
+                    <span class="year">2022 – Present</span>
+
+                    <h4>Diploma in Information Technology</h4>
+
+                    <h6 class="text-primary">
+                        Jomo Kenyatta University of Agriculture and Technology (JKUAT)
+                    </h6>
+
+                    <p>
+                        Currently pursuing a Diploma in Information Technology with
+                        emphasis on:
+                    </p>
+
+                    <ul>
+                        <li>Web Development</li>
+                        <li>Object-Oriented Programming</li>
+                        <li>Database Systems</li>
+                        <li>Networking</li>
+                        <li>Software Engineering</li>
+                        <li>Systems Analysis & Design</li>
+                        <li>IT Project Management</li>
+                    </ul>
+
+                    <a href="assets/certificates/transcript-jkuat.pdf"
+                       class="btn btn-outline-primary btn-sm mt-2">
+                        View Transcript
+                    </a>
+
+                </div>
+            </div>
+
+            <!-- Egerton -->
+            <div class="timeline-item" data-aos="fade-left">
+
+                <div class="timeline-icon">
+                    <i class="fas fa-desktop"></i>
+                </div>
+
+                <div class="timeline-content">
+
+                    <span class="year">2015</span>
+
+                    <h4>Information & Communication Technology (ICT)</h4>
+
+                    <h6 class="text-primary">
+                        Egerton University
+                    </h6>
+
+                    <p>
+                        Successfully completed professional ICT training covering:
+                    </p>
+
+                    <ul>
+                        <li>Microsoft Office Suite</li>
+                        <li>Internet & Email</li>
+                        <li>Computer Applications</li>
+                        <li>Digital Communication</li>
+                        <li>Basic ICT Skills</li>
+                    </ul>
+
+                    <a href="assets/certificates/egerton-ict.pdf"
+                       class="btn btn-outline-primary btn-sm mt-2">
+                        View Certificate
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Professional Qualifications -->
+
+            <div class="timeline-item" data-aos="fade-right">
+
+                <div class="timeline-icon">
+                    <i class="fas fa-user-graduate"></i>
+                </div>
+
+                <div class="timeline-content">
+
+                    <span class="year">Professional Qualifications</span>
+
+                    <h4>Academic Qualifications</h4>
+
+                    <ul>
+                        <li>Master of Project Planning & Management</li>
+                        <li>Bachelor of Business Administration (Accounting)</li>
+                        <li>Diploma in Technical Education (Accounting)</li>
+                        <li>Diploma in Accounting</li>
+                    </ul>
+
+                    <small class="text-muted">
+                        Certificates available upon request.
+                    </small>
+
+                </div>
+
+            </div>
+
+            <!-- Short Courses -->
+
+            <div class="timeline-item" data-aos="fade-left">
+
+                <div class="timeline-icon">
+                    <i class="fas fa-award"></i>
+                </div>
+
+                <div class="timeline-content">
+
+                    <span class="year">Professional Development</span>
+
+                    <h4>Short Courses</h4>
+
+                    <ul>
+                        <li>Learning Lions Digital Skills</li>
+                        <li>Purple Academy Training</li>
+                        <li>KYEOP Digital Skills Programme</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <!-- KCSE -->
+
+            <div class="timeline-item" data-aos="fade-right">
+
+                <div class="timeline-icon">
+                    <i class="fas fa-school"></i>
+                </div>
+
+                <div class="timeline-content">
+
+                    <span class="year">2011 – 2014</span>
+
+                    <h4>Kenya Certificate of Secondary Education (KCSE)</h4>
+
+                    <h6 class="text-primary">
+                        Kapsokwony Boys High School
+                    </h6>
+
+                </div>
+
+            </div>
+
+            <!-- KCPE -->
+
+            <div class="timeline-item" data-aos="fade-left">
+
+                <div class="timeline-icon">
+                    <i class="fas fa-book-reader"></i>
+                </div>
+
+                <div class="timeline-content">
+
+                    <span class="year">2002 – 2010</span>
+
+                    <h4>Kenya Certificate of Primary Education (KCPE)</h4>
+
+                    <h6 class="text-primary">
+                        Blessed Academy
+                    </h6>
+
+                </div>
+
+            </div<!-- =========================
+     EDUCATION SECTION
+========================== -->
+<section id="education" class="py-5 bg-light">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h6 class="text-primary fw-bold">MY JOURNEY</h6>
+            <h2 class="fw-bold display-5">Education & Professional Training</h2>
+            <p class="text-muted">
+                My academic journey reflects a strong foundation in Information Technology,
+                Business Administration, Accounting, Education and Project Management.
+            </p>
+        </div>
+
+        <div class="timeline">
+
+            <!-- JKUAT -->
+            <div class="timeline-item" data-aos="fade-right">
+                <div class="timeline-icon">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+
+                <div class="timeline-content">
+                    <span class="year">2022 – Present</span>
+
+                    <h4>Diploma in Information Technology</h4>
+
+                    <h6 class="text-primary">
+                        Jomo Kenyatta University of Agriculture and Technology (JKUAT)
+                    </h6>
+
+                    <p>
+                        Currently pursuing a Diploma in Information Technology with
+                        emphasis on:
+                    </p>
+
+                    <ul>
+                        <li>Web Development</li>
+                        <li>Object-Oriented Programming</li>
+                        <li>Database Systems</li>
+                        <li>Networking</li>
+                        <li>Software Engineering</li>
+                        <li>Systems Analysis & Design</li>
+                        <li>IT Project Management</li>
+                    </ul>
+
+                    <a href="assets/certificates/transcript-jkuat.pdf"
+                       class="btn btn-outline-primary btn-sm mt-2">
+                        View Transcript
+                    </a>
+
+                </div>
+            </div>
+
+            <!-- Egerton -->
+            <div class="timeline-item" data-aos="fade-left">
+
+                <div class="timeline-icon">
+                    <i class="fas fa-desktop"></i>
+                </div>
+
+                <div class="timeline-content">
+
+                    <span class="year">2015</span>
+
+                    <h4>Information & Communication Technology (ICT)</h4>
+
+                    <h6 class="text-primary">
+                        Egerton University
+                    </h6>
+
+                    <p>
+                        Successfully completed professional ICT training covering:
+                    </p>
+
+                    <ul>
+                        <li>Microsoft Office Suite</li>
+                        <li>Internet & Email</li>
+                        <li>Computer Applications</li>
+                        <li>Digital Communication</li>
+                        <li>Basic ICT Skills</li>
+                    </ul>
+
+                    <a href="assets/certificates/egerton-ict.pdf"
+                       class="btn btn-outline-primary btn-sm mt-2">
+                        View Certificate
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Professional Qualifications -->
+
+            <div class="timeline-item" data-aos="fade-right">
+
+                <div class="timeline-icon">
+                    <i class="fas fa-user-graduate"></i>
+                </div>
+
+                <div class="timeline-content">
+
+                    <span class="year">Professional Qualifications</span>
+
+                    <h4>Academic Qualifications</h4>
+
+                    <ul>
+                        <li>Master of Project Planning & Management</li>
+                        <li>Bachelor of Business Administration (Accounting)</li>
+                        <li>Diploma in Technical Education (Accounting)</li>
+                        <li>Diploma in Accounting</li>
+                    </ul>
+
+                    <small class="text-muted">
+                        Certificates available upon request.
+                    </small>
+
+                </div>
+
+            </div>
+
+            <!-- Short Courses -->
+
+            <div class="timeline-item" data-aos="fade-left">
+
+                <div class="timeline-icon">
+                    <i class="fas fa-award"></i>
+                </div>
+
+                <div class="timeline-content">
+
+                    <span class="year">Professional Development</span>
+
+                    <h4>Short Courses</h4>
+
+                    <ul>
+                        <li>Learning Lions Digital Skills</li>
+                        <li>Purple Academy Training</li>
+                        <li>KYEOP Digital Skills Programme</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <!-- KCSE -->
+
+            <div class="timeline-item" data-aos="fade-right">
+
+                <div class="timeline-icon">
+                    <i class="fas fa-school"></i>
+                </div>
+
+                <div class="timeline-content">
+
+                    <span class="year">2011 – 2014</span>
+
+                    <h4>Kenya Certificate of Secondary Education (KCSE)</h4>
+
+                    <h6 class="text-primary">
+                        Kapsokwony Boys High School
+                    </h6>
+
+                </div>
+
+            </div>
+
+            <!-- KCPE -->
+
+            <div class="timeline-item" data-aos="fade-left">
+
+                <div class="timeline-icon">
+                    <i class="fas fa-book-reader"></i>
+                </div>
+
+                <div class="timeline-content">
+
+                    <span class="year">2002 – 2010</span>
+
+                    <h4>Kenya Certificate of Primary Education (KCPE)</h4>
+
+                    <h6 class="text-primary">
+                        Blessed Academy
+                    </h6>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+        </div>
+
+    </div>
+</section>
